@@ -1,6 +1,6 @@
 import json
 import random
-from pathlib import Path
+from pathlib import Pat
 
 FILE = Path("flashcards.json")
 
